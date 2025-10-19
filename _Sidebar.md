@@ -6,7 +6,7 @@
 <summary>PLAN</summary>
 <div markdown="1">
 
-- [[PACKAGE STRUCTURE|-PACKAGE STRUCTURE]]
+- [[PACKAGE STRUCTURE|-Package Structure]]
 
 </div>
 </details>
