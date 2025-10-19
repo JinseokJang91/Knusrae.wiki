@@ -8,6 +8,11 @@
 
 - [[PACKAGE STRUCTURE|Package-Structure]]
 
+<!-- 
+   TODO 기술 스택, 프로젝트 정보, 애플리케이션 정보 
+-->
+<!-- - [[TECH or SKILL STACK|***]] -->
+
 </div>
 </details>
 <details>
@@ -26,7 +31,9 @@
 
 
 
-
+<!-- 
+   TODO 개발, 테스트, 유지보수(운영) 카테고리도 만들기
+-->
 
 <!-- ## 📕DEVELOPMENT💻 -->
 
