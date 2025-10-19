@@ -1,12 +1,12 @@
 # 📚KNUSRAE🍽️
 
-## 📗PLAN & DESIGN📝
+## 📗PLAN📝 & DESIGN🎨
 
 <details>
-<summary>PLAN</summary>
+<summary><b>📝PLAN</b></summary>
 <div markdown="1">
 
-- [[PACKAGE STRUCTURE]]
+- [[PACKAGE STRUCTURE|Package-Structure]]
 
 </div>
 </details>
