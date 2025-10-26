@@ -1,1 +1,1 @@
-© _made by jangjinseok_
+© _made by jinseok jang_
