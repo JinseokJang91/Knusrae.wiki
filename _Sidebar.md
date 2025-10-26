@@ -6,8 +6,8 @@
 <summary><b>📝PLAN</b></summary>
 <div markdown="1">
 
-- [[PACKAGE STRUCTURE|Package-Structure]]
-- [[LOGIN PROCESS|LOGIN-PROCESS]]
+- [[Package Structure|Package-Structure]]
+- [[Login Process|LOGIN-PROCESS]]
 
 <!-- 
    TODO 기술 스택, 프로젝트 정보, 애플리케이션 정보 
@@ -20,10 +20,10 @@
 <summary><b>🎨DESIGN</b></summary>
 <div markdown="1">
 
-- [[UI MOCKUP - RECOMMEND|User-Interface-MOCKUP-‐-Recommend]]
-- [[UI MOCKUP- RECIPE|User-Interface-MOCKUP-‐-Recipe]]
-- [[UI MOCKUP- COMMUNITY|User-Interface-MOCKUP-‐-Community]]
-- [[UI MOCKUP- MYPAGE|User-Interface-MOCKUP-‐-MyPage]]
+- [[UI Mockup - RECOMMEND|User-Interface-MOCKUP-‐-Recommend]]
+- [[UI Mockup- RECIPE|User-Interface-MOCKUP-‐-Recipe]]
+- [[UI Mockup- COMMUNITY|User-Interface-MOCKUP-‐-Community]]
+- [[UI Mockup- MYPAGE|User-Interface-MOCKUP-‐-MyPage]]
 
 <!-- - [[표시할 텍스트|Wiki Page Title(띄어쓰기는 -로 표시)]] -->
 
