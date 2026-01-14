@@ -20,6 +20,7 @@
 <summary><b>🎨DESIGN</b></summary>
 <div markdown="1">
 
+- [[Layout|Layout-(changed)]]
 - [[UI Mockup - RECOMMEND|User-Interface-MOCKUP-‐-Recommend]]
 - [[UI Mockup- RECIPE|User-Interface-MOCKUP-‐-Recipe]]
 - [[UI Mockup- COMMUNITY|User-Interface-MOCKUP-‐-Community]]
